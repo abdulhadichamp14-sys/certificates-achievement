@@ -19,3 +19,9 @@ Hi, I'm *Abdul Hadi Zaffar*, a Grade 9 student passionate about Computer Science
 
 <img width="2112" height="1632" alt="CS50x- pnp" src="https://github.com/user-attachments/assets/57b75ca6-8ba5-4e90-9423-3c7ba2fff8e6" />
 
+
+### 3. Python Essentials 1 — Cisco Networking Academy & Python Institute
+* *Issued:* August 25, 2026
+* *Issuing Organizations:* Cisco Networking Academy & OpenEDG Python Institute
+* *What I Learned:* Designing, developing, debugging, and refactoring computer programs in Python 3, algorithmic thinking, utilizing the Python Standard Library, and understanding the role of a programmer in the software development process (PCEP Entry-Level Python curriculum).
+* [PythonEssentials1Update20261129-20-b3o0x2.pdf](https://github.com/user-attachments/files/35578573/PythonEssentials1Update20261129-20-b3o0x2.pdf)
