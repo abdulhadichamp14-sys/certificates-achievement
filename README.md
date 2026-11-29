@@ -8,11 +8,12 @@ Hi, I'm *Abdul Hadi Zaffar*, a Grade 9 student passionate about Computer Science
 * *Completed:* November 2026
 * *What I Learned:* Building and validating machine learning models using Decision Trees and Random Forests in Python, and preventing underfitting and overfitting.
 
-![Kaggle Intro to Machine Learning](./Kaggle-Intro-to-Machine-Learning.png)
+![Kaggle Intro to Machine Learning](./Kaggle%20-%20Intro%20to%20Machine%20Learning.png)
 
 ---
 
 ### 2. CS50's Introduction to Computer Science — Harvard
+* *Completed:* 2026
 * *What I Learned:* Foundational computer science concepts including algorithms, data structures, memory management, and programming in C, Python, SQL, HTML, CSS, and JavaScript.
 
-![CS50 Certificate](./CS50x-png.png)
+![CS50 Certificate](./CS50x-prep.png)
