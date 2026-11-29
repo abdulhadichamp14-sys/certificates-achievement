@@ -26,5 +26,9 @@ Hi, I'm *Abdul Hadi Zaffar*, a Grade 9 student passionate about Computer Science
 * *What I Learned:* Designing, developing, debugging, and refactoring computer programs in Python 3, algorithmic thinking, utilizing the Python Standard Library, and understanding the role of a programmer in the software development process (PCEP Entry-Level Python curriculum).
 <img width="1146" height="883" alt="PythonEssentials1 (2)" src="https://github.com/user-attachments/assets/0f402571-2871-46b3-bddf-2af0ac6492ba" />
 
+### 4. One Million Prompters — Dubai Future Foundation
+* *Completed:* 2026
+* *What I Learned:* Prompt engineering for artificial intelligence systems, structuring effective AI workflows, and applying generative AI tools aligned with the Dubai Universal Blueprint for Artificial Intelligence.
+* <img width="1267" height="880" alt="One-Million-Prompters-Dubai-Future-Foundation" src="https://github.com/user-attachments/assets/1726aee4-18ab-4ab6-b9a6-a10b5c8fe656" />
 
 
