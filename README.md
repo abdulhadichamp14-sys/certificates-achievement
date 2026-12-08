@@ -36,3 +36,7 @@ Hi, I'm *Abdul Hadi Zaffar*, a Grade 9 student passionate about Computer Science
 * What I Learned: Key concepts of artificial intelligence and machine learning, including search algorithms, adversarial search, knowledge representation, probabilistic inference, machine learning, neural networks, and natural language processing across twelve hands-on Python projects.
 
 ![CS50's Introduction to Artificial Intelligence with Python Certificate](https://cs50.harvard.edu/certificates/3d635d20-1654-4c12-a478-009250578e2d.png?size=letter)
+### 6. Intermediate Machine Learning — Kaggle
+* Completed: November 2026
+* What I Learned: Practical techniques to improve machine learning models, including handling missing values, encoding categorical variables, building pipelines, cross-validation, gradient boosting with XGBoost, and preventing data leakage.
+<img width="4800" height="2960" alt="download" src="https://github.com/user-attachments/assets/edb2f0a4-9d88-40d3-bb34-537fecbd7593" />
