@@ -31,4 +31,8 @@ Hi, I'm *Abdul Hadi Zaffar*, a Grade 9 student passionate about Computer Science
 * *What I Learned:* Prompt engineering for artificial intelligence systems, structuring effective AI workflows, and applying generative AI tools aligned with the Dubai Universal Blueprint for Artificial Intelligence.
 * <img width="1267" height="880" alt="One-Million-Prompters-Dubai-Future-Foundation" src="https://github.com/user-attachments/assets/1726aee4-18ab-4ab6-b9a6-a10b5c8fe656" />
 
+### 5. CS50's Introduction to Artificial Intelligence with Python — Harvard
+* Completed: 2026
+* What I Learned: Key concepts of artificial intelligence and machine learning, including search algorithms, adversarial search, knowledge representation, probabilistic inference, machine learning, neural networks, and natural language processing across twelve hands-on Python projects.
 
+![CS50's Introduction to Artificial Intelligence with Python Certificate](https://cs50.harvard.edu/certificates/3d635d20-1654-4c12-a478-009250578e2d.png?size=letter)
